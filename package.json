@@ -1,0 +1,18 @@
+{
+  "name": "desafio-auvo-qa",
+  "version": "1.0.0",
+  "description": "Projeto de automação de testes para o desafio Auvo QA",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:chrome": "npx playwright test --project=chromium",
+    "test:report": "npx playwright show-report"
+  },
+  "keywords": ["playwright", "automation", "testing", "qa"],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
